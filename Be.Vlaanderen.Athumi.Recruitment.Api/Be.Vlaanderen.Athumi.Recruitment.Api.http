@@ -1,0 +1,28 @@
+@baseUrl = http://localhost:5101
+
+### Get orders (page 1)
+GET {{baseUrl}}/order?page=1&pageSize=10
+
+### Place order
+POST {{baseUrl}}/order
+Content-Type: application/json
+
+{
+  "customerName": "Test Customer",
+  "lines": [
+    { "productName": "Coffee beans 1 kg", "quantity": 2, "unitPrice": 18.50 },
+    { "productName": "Milk frother", "quantity": 1, "unitPrice": 39.99 }
+  ]
+}
+
+### Invalid order (no name, no lines)
+POST {{baseUrl}}/order
+Content-Type: application/json
+
+{
+  "customerName": "",
+  "lines": []
+}
+
+### Notifications
+GET {{baseUrl}}/notification

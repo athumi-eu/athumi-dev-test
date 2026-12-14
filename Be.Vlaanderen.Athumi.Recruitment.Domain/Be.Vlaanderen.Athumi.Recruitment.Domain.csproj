@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The domain knows nothing about EF Core, ASP.NET Core or MassTransit (enforced by the architecture tests). -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\Be.Vlaanderen.Athumi.Recruitment.Common\Be.Vlaanderen.Athumi.Recruitment.Common.csproj" />
+  </ItemGroup>
+
+</Project>

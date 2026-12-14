@@ -1,0 +1,19 @@
+<Card>
+    <template #title>
+        <div class="flex items-center justify-between">
+            <span>Notifications</span>
+            <Button label="Refresh" icon="pi pi-refresh" severity="secondary" outlined :loading="isLoading" @click="refresh" />
+        </div>
+    </template>
+    <template #content>
+        <Message v-if="errorMessage" severity="error" class="mb-4">{{ errorMessage }}</Message>
+
+        <ul class="flex flex-col divide-y divide-surface-200" data-testid="notifications-list">
+            <li v-for="notification in notifications" :key="notification.id" class="flex justify-between py-2">
+                <span>{{ notification.message }}</span>
+                <time class="text-surface-500">{{ formatDateTime(notification.createdAtUtc) }}</time>
+            </li>
+            <li v-if="!isLoading && notifications.length === 0" class="py-2 text-surface-500">No notifications yet.</li>
+        </ul>
+    </template>
+</Card>

@@ -1,0 +1,35 @@
+<Card>
+    <template #title>New order</template>
+    <template #content>
+        <RecOrderForm :key="formKey" :is-saving="isSaving" @submit="onPlaceOrder" />
+    </template>
+</Card>
+
+<Card>
+    <template #title>Overview</template>
+    <template #content>
+        <Message v-if="errorMessage" severity="error" class="mb-4">{{ errorMessage }}</Message>
+
+        <DataTable
+            :value="orders"
+            data-key="id"
+            lazy
+            paginator
+            :rows="pageSize"
+            :total-records="totalCount"
+            :first="(page - 1) * pageSize"
+            :loading="isLoading"
+            data-testid="orders-table"
+            @page="onPage">
+            <Column field="customerName" header="Customer" />
+            <Column field="lineCount" header="Lines" />
+            <Column header="Total">
+                <template #body="{ data }">{{ formatCurrency(data.total) }}</template>
+            </Column>
+            <Column header="Placed at">
+                <template #body="{ data }">{{ formatDateTime(data.placedAtUtc) }}</template>
+            </Column>
+            <template #empty>No orders found.</template>
+        </DataTable>
+    </template>
+</Card>

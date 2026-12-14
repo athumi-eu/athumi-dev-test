@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <PackageReference Include="Mediator.Abstractions" Version="3.0.2" />
+    <PackageReference Include="MassTransit.Abstractions" Version="8.5.7" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Be.Vlaanderen.Athumi.Recruitment.Domain\Be.Vlaanderen.Athumi.Recruitment.Domain.csproj" />
+    <ProjectReference Include="..\Be.Vlaanderen.Athumi.Recruitment.DTO\Be.Vlaanderen.Athumi.Recruitment.DTO.csproj" />
+  </ItemGroup>
+
+</Project>

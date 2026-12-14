@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Api/Be.Vlaanderen.Athumi.Recruitment.Api.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Processor.Api/Be.Vlaanderen.Athumi.Recruitment.Processor.Api.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Application/Be.Vlaanderen.Athumi.Recruitment.Application.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Domain/Be.Vlaanderen.Athumi.Recruitment.Domain.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.DataAccess/Be.Vlaanderen.Athumi.Recruitment.DataAccess.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.DTO/Be.Vlaanderen.Athumi.Recruitment.DTO.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Common/Be.Vlaanderen.Athumi.Recruitment.Common.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Tests.Common/Be.Vlaanderen.Athumi.Recruitment.Tests.Common.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Domain.Tests/Be.Vlaanderen.Athumi.Recruitment.Domain.Tests.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Application.Tests/Be.Vlaanderen.Athumi.Recruitment.Application.Tests.csproj" />
+    <Project Path="Be.Vlaanderen.Athumi.Recruitment.Architecture.Tests/Be.Vlaanderen.Athumi.Recruitment.Architecture.Tests.csproj" />
+  </Folder>
+</Solution>
