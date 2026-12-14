@@ -7,8 +7,8 @@ A small ordering system. Users place orders, and a notification is created async
 | Api (orders and notifications) | http://localhost:5101 (Swagger at `/swagger`) |
 | Processor.Api (handles messages) | http://localhost:5102 (only `/health`) |
 | ClientApp (Vue) | http://localhost:8080 |
-| RabbitMQ management | http://localhost:15672 (junior / junior) |
-| PostgreSQL | localhost:5432, database `recruitment` (junior / junior) |
+| RabbitMQ management | http://localhost:15672
+| PostgreSQL | localhost:5432, database `recruitment` |
 
 See `AGENTS.md` for the structure of the solution and the conventions.
 
