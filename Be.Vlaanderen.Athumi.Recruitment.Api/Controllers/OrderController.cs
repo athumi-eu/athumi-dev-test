@@ -70,11 +70,9 @@ public class OrderController(
         }
 
         var total = orders.Sum(o => o.Total.Amount);
-        if (total > 1000)
-        {
-            logger.LogInformation($"Big customer: {name} (first order {orders[0].Id})");
-            NotifyBigCustomer(name, total);
-        }
+        if (total <= 1000) return new OkObjectResult(result);
+        logger.LogInformation($"Big customer: {name} (first order {orders[0].Id})");
+        NotifyBigCustomer(name, total);
 
         return new OkObjectResult(result);
     }
